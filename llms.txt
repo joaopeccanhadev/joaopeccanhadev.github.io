@@ -1,6 +1,6 @@
 # João Peçanha
 
-> Mid-level Forward Deployed Engineer (FDE) and iOS and Android developer. I build websites, apps, automations and AI agents.
+> Senior Forward Deployed Engineer (FDE) and iOS and Android developer. I build websites, apps, automations and AI agents.
 
 ## What he does
 
@@ -20,7 +20,7 @@
 ## Pages
 
 - [Story](https://joaopeccanhadev.github.io/en/story)
-- [Contact](https://joaopeccanhadev.github.io/en/contact)
+- [Contact](https://joaopeccanhadev.github.io/en/contact): joaopeccanha18@gmail.com
 - [Portfolio (pt-BR)](https://joaopeccanhadev.github.io/)
 - [Portfolio (en)](https://joaopeccanhadev.github.io/en/)
 - [Portfolio (es)](https://joaopeccanhadev.github.io/es/)
