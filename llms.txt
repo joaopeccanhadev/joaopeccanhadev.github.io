@@ -1,0 +1,35 @@
+# João Peçanha
+
+> Mid-level Forward Deployed Engineer (FDE) and iOS and Android developer. I build websites, apps, automations and AI agents.
+
+## What he does
+
+- AI agents: Agents that answer, organize and carry out tasks inside the company.
+- Automations: Repetitive tasks that start running on their own.
+- iOS and Android: Apps designed around the way each business works.
+- Websites and systems: Fast, responsive and made to measure.
+
+## Projects
+
+- [Over Horizon](https://overhorizon.com.br/en/): Website
+- [Autentique](https://autentique.pt/): Website
+- [Imigrar.org](https://imigrar.org/): News portal
+- [AquaGest BC](https://aquagestbc.pt/): Management system
+- [Raízes](https://raizonline.com/): Website
+
+## Pages
+
+- [Story](https://joaopeccanhadev.github.io/en/story)
+- [Contact](https://joaopeccanhadev.github.io/en/contact)
+- [Portfolio (pt-BR)](https://joaopeccanhadev.github.io/)
+- [Portfolio (en)](https://joaopeccanhadev.github.io/en/)
+- [Portfolio (es)](https://joaopeccanhadev.github.io/es/)
+- [Portfolio (de)](https://joaopeccanhadev.github.io/de/)
+- [Portfolio (fr)](https://joaopeccanhadev.github.io/fr/)
+- [Portfolio (zh-Hans)](https://joaopeccanhadev.github.io/zh/)
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/joaopeccanha/)
+- [GitHub](https://github.com/joaopeccanha18)
+- [Instagram](https://www.instagram.com/joaopeccanha/)
